@@ -1,0 +1,25 @@
+# Unity generated / local folders (TinySkyTemple project)
+TinySkyTemple/[Ll]ibrary/
+TinySkyTemple/[Tt]emp/
+TinySkyTemple/[Oo]bj/
+TinySkyTemple/[Bb]uild/
+TinySkyTemple/[Bb]uilds/
+TinySkyTemple/[Ll]ogs/
+TinySkyTemple/[Uu]serSettings/
+TinySkyTemple/[Mm]emoryCaptures/
+TinySkyTemple/.vscode/
+TinySkyTemple/.plastic/
+
+# Visual Studio / Rider generated
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.suo
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
